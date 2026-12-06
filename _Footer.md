@@ -1,1 +1,1 @@
-Works On My Machine — self-hosting with Docker. $0, laptop only. [Repo](https://github.com/NetworkNerd1337/Works-On-My-Machine) · [Contents](Contents)
+Works On My Machine is free and not for sale. Apache License 2.0. Part of the Infrastructure Fundamentals Series. More series live on the [Learning Labs](https://ryanthomashuff.com/learning-labs/) page. These pages come from `docs/wiki/` in the repo; see [Maintaining This Wiki](Maintaining-This-Wiki).

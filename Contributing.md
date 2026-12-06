@@ -3,7 +3,7 @@
 This is a learning lab, not a product. Contributions that make
 the labs clearer, the drills more honest, or the failure modes
 more real are welcome. Contributions that add features for their
-own sake are not — the stack stays small on purpose.
+own sake are not; the stack stays small on purpose.
 
 ## How to contribute
 
@@ -23,13 +23,13 @@ own sake are not — the stack stays small on purpose.
 - **Beginner/intermediate, $0, laptop only.** No cloud account,
   no paid service, no domain name required.
 - **Pin versions.** Every image tag and every Python package is
-  pinned to a version verified live. If you bump one, say where
-  you verified it.
+  pinned to a version that exists. If you bump one, say where
+  you checked it.
 - **CI must stay honest.** A drill that cannot fail is not a
   drill. If you change a drill, keep the negative check.
 - **No placeholders.** No unfinished markers, no filler text, no "coming soon".
 - **The wiki is generated from `docs/wiki/`.** Never edit wiki
-  pages in the GitHub wiki editor — the next publish overwrites
+  pages in the GitHub wiki editor; the next publish overwrites
   them. Edit the files in this repo instead.
 
 Next: [Roadmap](Roadmap)

@@ -18,7 +18,7 @@ into the GitHub wiki on every push to `main`.
 - **Internal links use page names**, not URLs: `[Lab 00](Lab-00-Setup)`.
   The test suite checks that every internal link resolves.
 - **Ports in the wiki must be published ports.** Do not write a
-  `127.0.0.1:PORT` that the Compose file does not publish — the
+  `127.0.0.1:PORT` that the Compose file does not publish; the
   test suite checks that too.
 
 ## First run

@@ -1,7 +1,7 @@
 # The Reference Environment
 
 One Docker Compose stack, `homelab`, that grows lab by lab. The
-demo app is notes, a tiny Flask app with a Postgres backend —
+demo app is notes, a tiny Flask app with a Postgres backend,
 small enough that Docker is the hard part, real enough that
 volumes, networking, and the proxy all have something genuine
 to serve.
@@ -10,10 +10,10 @@ to serve.
 
 | Service | Image | Role |
 | --- | --- | --- |
-| caddy | caddy:2.11.9 | Reverse proxy — one hostname per service, local HTTPS |
+| caddy | caddy:2.11.9 | Reverse proxy; one hostname per service, local HTTPS |
 | notes | built from `app/` | The notes app (Flask + gunicorn) |
 | postgres | postgres:18.7 | The app's database |
-| uptime-kuma | louislam/uptime-kuma:2.5.13 | Status monitoring — the "is it up?" dashboard |
+| uptime-kuma | louislam/uptime-kuma:2.5.13 | Status monitoring; the "is it up?" dashboard |
 
 ```mermaid
 flowchart LR
@@ -51,12 +51,12 @@ flowchart LR
 | Lab | What changes in the stack |
 | --- | --- |
 | 00 | The stack starts: four containers, plain HTTP |
-| 01 | Nothing — you run the app image on its own, outside Compose |
+| 01 | Nothing; you run the app image on its own, outside Compose |
 | 02 | You learn the Compose lifecycle on the same stack |
-| 03 | You learn where the data lives — and destroy it on purpose |
+| 03 | You learn where the data lives, and destroy it on purpose |
 | 04 | The Caddyfile swaps to HTTPS; the root CA goes into your OS trust store |
 | 05 | A config change recreates the app; an image update recreates Caddy |
 | 06 | The backup script runs, and a restore proves it works |
 | Capstone | The whole stack moves to a "new machine" from one backup file |
 
-Next: [Lab 00 — Setup](Lab-00-Setup)
+Next: [Lab 00: Setup](Lab-00-Setup)

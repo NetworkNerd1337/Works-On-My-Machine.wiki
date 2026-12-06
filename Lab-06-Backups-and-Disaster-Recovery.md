@@ -1,8 +1,8 @@
-# Lab 06 — Backups & Disaster Recovery
+# Lab 06: Backups & Disaster Recovery
 
 Everything before this lab assumed the stack would keep working.
 This lab assumes it will not. A backup you have never restored
-is not a backup — it is a file you hope is useful. Today you
+is not a backup; it is a file you hope is useful. Today you
 restore it, on purpose, before you need it.
 
 ## Steps
@@ -15,18 +15,18 @@ restore it, on purpose, before you need it.
    restored stack serves the same certificates your browser
    already trusts.
 2. **Destroy the stack and restore it:** `docker compose down -v`
-   removes the volumes — the database, the Kuma data, the Caddy
+   removes the volumes: the database, the Kuma data, the Caddy
    data, all gone. Then `restore.sh` from the newest backup
    recreates the volumes and brings the stack up. Run
    `bash labs/capstone/verify.sh`: all eight checks pass, and
    the note you created before the backup is still listed.
 3. **What a backup does not cover:** the backup file itself (it
-   lives on the same disk as the stack — copy it somewhere else),
+   lives on the same disk as the stack, copy it somewhere else),
    the images (the manifest lists them; a restore re-pulls them),
    and time (notes created after the backup are not in it).
 4. **Write down your schedule:** weekly at minimum, daily is
    better, and the script takes under a minute. Decide where the
-   second copy lives — three copies, two kinds of storage, one
+   second copy lives: three copies, two kinds of storage, one
    off the machine.
 
 ## The lesson
@@ -47,4 +47,4 @@ restore it, on purpose, before you need it.
 
 The full lab is in [labs/06-backups-recovery/README.md](https://github.com/NetworkNerd1337/Works-On-My-Machine/blob/main/labs/06-backups-recovery/README.md).
 
-Next: [Capstone — The Server Moved](Capstone)
+Next: [Capstone. The Server Moved](Capstone)
