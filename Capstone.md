@@ -38,7 +38,7 @@ else has to be rebuilt from it.
 
 Eight checks, all passing, is what "the server moved and
 everything works" means. Not "it looks fine", not "the
-containers are up", the notes app answers through the proxy,
+containers are up". It means the notes app answers through the proxy,
 a note round-trips, a backup exists, the volumes exist,
 nothing is unhealthy.
 
